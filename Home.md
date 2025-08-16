@@ -1,7 +1,7 @@
 # 🍱 Welcome to the bento-recommender wiki!
 
 
-## Usefull Links
+## ⚓Usefull Links
 
 * https://mapstruct.org/documentation/stable/reference/html/index.html#mapping-composition
 * https://www.baeldung.com/
@@ -9,7 +9,7 @@
 
 ---
 
-### 🧠 Objective
+## 🧠 Objective
 
 A Spring Boot REST API that allows you to:
 
