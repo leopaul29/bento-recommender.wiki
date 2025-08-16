@@ -1,14 +1,6 @@
 # 🍱 Welcome to the bento-recommender wiki!
 
 
-## ⚓Usefull Links
-
-* https://mapstruct.org/documentation/stable/reference/html/index.html#mapping-composition
-* https://www.baeldung.com/
-* https://medium.com/javarevisited/how-i-finally-understood-docker-and-kubernetes-5debb13cacfe
-
----
-
 ## 🧠 Objective
 
 A Spring Boot REST API that allows you to:
