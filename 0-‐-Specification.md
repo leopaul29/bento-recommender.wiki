@@ -1,4 +1,4 @@
-## First Specification
+## Chat GPT spec
 
 ### 🧑‍🍳 **User Story – Bento Recommender**
 
