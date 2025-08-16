@@ -1,4 +1,4 @@
-# 🐳 Intro to Docker for you
+# 🐳 Docker file config
 
 Docker allows you to **launch your app and database in an isolated**, reproducible environment.
 
