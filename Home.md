@@ -1,4 +1,4 @@
-# Welcome to the bento-recommender wiki!
+# 🍱 Welcome to the bento-recommender wiki!
 
 
 ## Usefull Links
@@ -6,8 +6,6 @@
 * https://mapstruct.org/documentation/stable/reference/html/index.html#mapping-composition
 * https://www.baeldung.com/
 * https://medium.com/javarevisited/how-i-finally-understood-docker-and-kubernetes-5debb13cacfe
-
-## 🍱 Bento Recommender – 10-hour plan & Docker skeleton + Spring Boot
 
 ---
 
@@ -33,15 +31,3 @@ A Spring Boot REST API that allows you to:
 | Maven | Build tool |
 | Spring Security (optional) | To add a simple user token |
 
----
-
-## 🐳 Intro to Docker for you
-
-Docker allows you to **launch your app and database in an isolated**, reproducible environment.
-
-**You don't need to install PostgreSQL locally.**
-
-- `Dockerfile`: defines how to build and launch your app.
-- `docker-compose.yml`: launches all services together.
-
-Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
