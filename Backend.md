@@ -1,3 +1,5 @@
+# Code skeleton
+
 ```
 bento-recommender/
 ├── Dockerfile
