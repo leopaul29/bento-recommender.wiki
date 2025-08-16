@@ -1,3 +1,5 @@
+_Ces pages peuvent décrire l'architecture, les conventions de codage et les choix techniques de chaque partie._
+
 # Code skeleton
 
 ```
