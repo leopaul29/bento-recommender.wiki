@@ -12,7 +12,7 @@ I don't want to move everything to a monorepo with backend/frontend + 2 dockerfi
 I think it's overkill for the little I want to display.
 I choose to use thymleaf template
 
-# Search to implement frontend with Thymleaf
+# Search to implement frontend with Thymeleaf
 
 * https://www.baeldung.com/spring-boot-crud-thymeleaf
 * https://www.thymeleaf.org/doc/tutorials/3.0/thymeleafspring.html#views-and-view-resolvers-in-thymeleaf
